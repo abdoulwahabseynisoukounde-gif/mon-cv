@@ -1,0 +1,994 @@
+
+<!DOCTYPE html>
+<html lang= "fr" >
+<head>
+    <meta charset= »UTF-8 »>
+    <meta name= »viewport » content= »width=device-width, initial-scale=1.0 »>
+
+    <meta name= »description »
+          Content= »CV en ligne d’Abdoulwahab Seyni Soukounde, Technicien Supérieur en Énergie et Environnement Télécoms. »>
+
+    <title>Abdoulwahab Seyni Soukounde | CV en ligne</title>
+
+    <style>
+
+        :root {
+            --primary : #0d6efd ;
+            --secondary : #172b4d ;
+            --dark : #101828 ;
+            --light : #f7f9fc ;
+            --text : #344054 ;
+            --muted : #667085 ;
+            --white : #ffffff ;
+        }
+
+        Html {
+            Scroll-behavior : smooth ;
+        }
+
+        Body {
+            Font-family : ‘Poppins’, sans-serif ;
+            Background : var(--light) ;
+            Color : var(--text) ;
+            Transition : 0.3s ease ;
+        }
+
+        Section {
+            Padding : 90px 0 ;
+        }
+
+        .section-title {
+            Font-weight : 700 ;
+            Color : var(--dark) ;
+            Margin-bottom : 15px ;
+        }
+
+        .section-subtitle {
+            Color : var(--muted) ;
+            Max-width : 650px ;
+            Margin : auto ;
+        }
+
+        .section-line {
+            Width : 60px ;
+            Height : 4px ;
+            Background : var(--primary) ;
+            Margin : 15px auto 35px ;
+            Border-radius : 10px ;
+        }
+
+
+        .navbar {
+            Background : rgba(16, 24, 40, 0.96) ;
+            Backdrop-filter : blur(10px) ;
+        }
+
+        .navbar-brand {
+            Font-weight : 700 ;
+            Letter-spacing : 0.5px ;
+        }
+
+        .navbar-brand span {
+            Color : #6ea8fe ;
+        }
+
+        .navbar .nav-link {
+            Color : white ;
+            Font-weight : 500 ;
+            Margin-left : 10px ;
+            Transition : 0.3s ;
+        }
+
+        .navbar .nav-link :hover {
+            Color : #6ea8fe ;
+        }
+
+
+        #accueil {
+            Min-height : 100vh ;
+            Display : flex ;
+            Align-items : center ;
+
+            Background :
+                Linear-gradient(
+                    Rgba(16, 24, 40, 0.90),
+                    Rgba(23, 43, 77, 0.92)
+                ),
+                url(https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=80);
+
+            background-size : cover ;
+            background-position : center ;
+            color : white ;
+        }
+
+        .hero-content {
+            Padding-top : 70px ;
+        }
+
+        .hero-small {
+            Color : #9ec5fe ;
+            Font-weight : 600 ;
+            Text-transform : uppercase ;
+            Letter-spacing : 2px ;
+        }
+
+        .hero-title {
+            Font-size : clamp(2.5rem, 6vw, 5rem) ;
+            Font-weight : 800 ;
+            Line-height : 1.1 ;
+            Margin : 15px 0 ;
+        }
+
+        .hero-title span {
+            Color : #6ea8fe ;
+        }
+
+        .hero-description {
+            Max-width : 700px ;
+            Color : #d0d5dd ;
+            Font-size : 1.1rem ;
+            Line-height : 1.8 ;
+        }
+
+        .hero-buttons {
+            Margin-top : 30px ;
+        }
+
+        .hero-buttons .btn {
+            Border-radius : 30px ;
+            Padding : 12px 25px ;
+            Margin : 5px ;
+        }
+
+        .profile-container {
+            Position : relative ;
+            Display : inline-block ;
+        }
+
+        .profile-photo {
+            Width : 270px ;
+            Height : 270px ;
+            Object-fit : cover ;
+            Border-radius : 50% ;
+            Border : 7px solid rgba(255,255,255,0.9) ;
+            Box-shadow : 0 20px 50px rgba(0,0,0,0.35) ;
+        }
+
+        .profile-badge {
+            Position : absolute ;
+            Bottom : 10px ;
+            Right : 0 ;
+            Background : var(--primary) ;
+            Color : white ;
+            Padding : 12px 18px ;
+            Border-radius : 30px ;
+            Font-size : 13px ;
+            Font-weight : 600 ;
+        }
+
+
+        .about-card {
+            Background : white ;
+            Border : none ;
+            Border-radius : 20px ;
+            Padding : 35px ;
+            Box-shadow : 0 10px 35px rgba(16,24,40,0.08) ;
+        }
+
+        .info-item {
+            Display : flex ;
+            Gap : 15px ;
+            Margin-bottom : 20px ;
+        }
+
+        .info-icon {
+            Width : 45px ;
+            Height : 45px ;
+            Min-width : 45px ;
+            Display : flex ;
+            Align-items : center ;
+            Justify-content : center ;
+            Background : #eaf2ff ;
+            Color : var(--primary) ;
+            Border-radius : 12px ;
+            Font-size : 20px ;
+        }
+
+
+     
+
+        .custom-card {
+            Height : 100% ;
+            Border : none ;
+            Border-radius : 18px ;
+            Background : white ;
+            Padding : 30px ;
+            Box-shadow : 0 8px 30px rgba(16,24,40,0.07) ;
+            Transition : 0.35s ease ;
+        }
+
+        .custom-card :hover {
+            Transform : translateY(-8px) ;
+            Box-shadow : 0 15px 40px rgba(16,24,40,0.13) ;
+        }
+
+        .card-icon {
+            Width : 55px ;
+            Height : 55px ;
+            Display : flex ;
+            Justify-content : center ;
+            Align-items : center ;
+            Border-radius : 15px ;
+            Background : #eaf2ff ;
+            Color : var(--primary) ;
+            Font-size : 25px ;
+            Margin-bottom : 20px ;
+        }
+
+
+        .timeline {
+            Position : relative ;
+            Max-width : 850px ;
+            Margin : auto ;
+        }
+
+        .timeline ::before {
+            Content : « « ;
+            Position : absolute ;
+            Left : 10px ;
+            Top : 0 ;
+            Bottom : 0 ;
+            Width : 3px ;
+            Background : #dbe7f8 ;
+        }
+
+        .timeline-item {
+            Position : relative ;
+            Padding-left : 45px ;
+            Margin-bottom : 40px ;
+        }
+
+        .timeline-dot {
+            Position : absolute ;
+            Left : 0 ;
+            Top : 5px ;
+            Width : 23px ;
+            Height : 23px ;
+            Background : var(--primary) ;
+            Border-radius : 50% ;
+            Border : 5px solid #dbe7f8 ;
+        }
+
+        .timeline-date {
+            Color : var(--primary) ;
+            Font-weight : 600 ;
+            Margin-bottom : 5px ;
+        }
+
+
+        .skill-box {
+            Background : white ;
+            Padding : 25px ;
+            Border-radius : 18px ;
+            Box-shadow : 0 8px 25px rgba(16,24,40,0.06) ;
+        }
+
+        .skill-title {
+            Display : flex ;
+            Justify-content : space-between ;
+            Margin-bottom : 8px ;
+            Font-weight : 600 ;
+        }
+
+        .progress {
+            Height : 9px ;
+            Border-radius : 20px ;
+            Background : #e9eef5 ;
+        }
+
+        .progress-bar {
+            Border-radius : 20px ;
+        }
+
+
+        .tech-badge {
+            Display : inline-block ;
+            Background : #edf4ff ;
+            Color : var(--primary) ;
+            Padding : 10px 16px ;
+            Margin : 5px ;
+            Border-radius : 30px ;
+            Font-weight : 500 ;
+            Transition : 0.3s ;
+        }
+
+        .tech-badge :hover {
+            Background : var(--primary) ;
+            Color : white ;
+            Transform : translateY(-3px) ;
+        }
+
+
+        .project-card {
+            Overflow : hidden ;
+            Border-radius : 18px ;
+            Background : white ;
+            Box-shadow : 0 8px 30px rgba(16,24,40,0.08) ;
+            Height : 100% ;
+            Transition : 0.35s ;
+        }
+
+        .project-card :hover {
+            Transform : translateY(-7px) ;
+        }
+
+        .project-img {
+            Height : 200px ;
+            Width : 100% ;
+            Object-fit : cover ;
+        }
+
+        .project-body {
+            Padding : 25px ;
+        }
+
+
+
+        .contact-section {
+            Background : #101828 ;
+            Color : white ;
+        }
+
+        .contact-section .section-title {
+            Color : white ;
+        }
+
+        .contact-item {
+            Display : flex ;
+            Align-items : center ;
+            Gap : 15px ;
+            Margin-bottom : 20px ;
+        }
+
+        .contact-item i {
+            Width : 45px ;
+            Height : 45px ;
+            Display : flex ;
+            Align-items : center ;
+            Justify-content : center ;
+            Background : #1d2939 ;
+            Border-radius : 12px ;
+            Color : #6ea8fe ;
+        }
+
+        .contact-item a {
+            Color : white ;
+            Text-decoration : none ;
+        }
+
+
+     
+
+        Footer {
+            Background : #0b1220 ;
+            Color : #98a2b3 ;
+            Padding : 25px 0 ;
+        }
+
+
+     
+
+        #topBtn {
+            Position : fixed ;
+            Right : 20px ;
+            Bottom : 20px ;
+            Width : 45px ;
+            Height : 45px ;
+            Border : none ;
+            Border-radius : 50% ;
+            Background : var(--primary) ;
+            Color : white ;
+            Display : none ;
+            z-index : 999 ;
+        }
+
+
+        /* =====================================================
+           DARK MODE
+        ===================================================== */
+
+        Body.dark-mode {
+            Background : #0f172a ;
+            Color : #e5e7eb ;
+        }
+
+        Body.dark-mode .bg-light {
+            Background : #0f172a !important ;
+        }
+
+        Body.dark-mode .section-title {
+            Color : white ;
+        }
+
+        Body.dark-mode .custom-card,
+        Body.dark-mode .about-card,
+        Body.dark-mode .skill-box,
+        Body.dark-mode .project-card {
+            Background : #1e293b ;
+            Color : #e5e7eb ;
+        }
+
+        Body.dark-mode .text-muted,
+        Body.dark-mode .section-subtitle {
+            Color : #aab4c3 !important ;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width : 991px) {
+
+            .hero-content {
+                Text-align : center ;
+            }
+
+            .hero-description {
+                Margin : auto ;
+            }
+
+            .profile-photo {
+                Width : 220px ;
+                Height : 220px ;
+            }
+
+            .profile-container {
+                Margin-top : 40px ;
+            }
+        }
+
+        @media (max-width : 576px) {
+
+            Section {
+                Padding : 65px 0 ;
+            }
+
+            .hero-title {
+                Font-size : 2.4rem ;
+            }
+
+            .hero-description {
+                Font-size : 0.95rem ;
+            }
+
+            .profile-photo {
+                Width : 190px ;
+                Height : 190px ;
+            }
+
+            .about-card,
+            .custom-card,
+            .skill-box {
+                Padding : 22px ;
+            }
+        }
+
+
+     
+
+        @media print {
+
+            .navbar,
+            #topBtn,
+            .no-print {
+                Display : none !important ;
+            }
+
+            Body {
+                Background : white ;
+            }
+
+            Section {
+                Padding : 30px 0 ;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<nav class= »navbar navbar-expand-lg navbar-dark fixed-top »>
+
+    <div class= »container »>
+
+        <a class= »navbar-brand » href= »#accueil »>
+            A.S <span>Soukounde</span>
+        </a>
+
+        <button
+            Class= »navbar-toggler »
+            Type= »button »
+            Data-bs-toggle= »collapse »
+            Data-bs-target= »#menu »>
+
+            <span class= »navbar-toggler-icon »></span>
+
+        </button>
+
+        <div class= »collapse navbar-collapse » id= »menu »>
+
+            <ul class= »navbar-nav ms-auto »>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#accueil »>Accueil</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#apropos »>À propos</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#formation »>Formation</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#experience »>Expérience</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#competences »>Compétences</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#projets »>Projets</a>
+                </li>
+
+                <li class= »nav-item »>
+                    <a class= »nav-link » href= »#contact »>Contact</a>
+                </li>
+
+            </ul>
+
+            <button
+                Onclick= »toggleDarkMode() »
+                Class= »btn btn-outline-light ms-lg-3 mt-2 mt-lg-0 »
+                Title= »Mode sombre »>
+
+                <i class= »bi bi-moon-fill »></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<section id= »accueil »>
+
+    <div class= »container »>
+
+        <div class= »row align-items-center »>
+
+            <div
+                Class= »col-lg-7 hero-content »
+                Data-aos= »fade-right »>
+
+                <p class= »hero-small »>
+                    Bienvenue sur mon CV en ligne
+                </p>
+
+                <h1 class= »hero-title »>
+                    Abdoulwahab
+                    <span>Seyni Soukounde</span>
+                </h1>
+
+                <h3 class= »mb-4 »>
+                    Technicien Supérieur en
+                    Énergie & Environnement Télécoms
+                </h3>
+
+                <p class= »hero-description »>
+
+                    Passionné par les télécommunications,
+                    Les technologies numériques, les réseaux
+                    Et les solutions énergétiques durables.
+                    Je m’intéresse particulièrement à la
+                    Convergence entre énergie, télécoms et
+                    Numérique.
+
+                </p>
+
+                <div class= »hero-buttons »>
+
+                    <a href= »#contact »
+                       Class= »btn btn-primary »>
+
+                        <i class= »bi bi-envelope »></i>
+                        Me contacter
+
+                    </a>
+
+                    <button
+                        Onclick= »window.print() »
+                        Class= »btn btn-outline-light »>
+
+                        <i class= »bi bi-download »></i>
+                        Télécharger / Imprimer
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div
+                Class= »col-lg-5 text-center »
+                Data-aos= »fade-left »>
+
+                <div class= »profile-container »>
+
+                    <img
+                        Src= »photo.jpg »
+                        Alt= »Photo de Abdoulwahab Seyni Soukounde »
+                        Class= »profile-photo »>
+
+                    <div class= »profile-badge »>
+
+                        <i class= »bi bi-check-circle-fill »></i>
+
+                        Disponible
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id= »apropos »>
+
+    <div class= »container »>
+
+        <div class= »text-center »
+             Data-aos= »fade-up »>
+
+            <h2 class= »section-title »>
+                À propos de moi
+            </h2>
+
+            <p class= »section-subtitle »>
+                Quelques informations sur mon profil
+                Et mes domaines d’intérêt.
+            </p>
+
+            <div class= »section-line »></div>
+
+        </div>
+
+
+        <div class= »row g-4 align-items-center »>
+
+            <div
+                Class= »col-lg-7 »
+                Data-aos= »fade-right »>
+
+                <div class= »about-card »>
+
+                    <h3 class= »mb-4 »>
+                        Profil professionnel
+                    </h3>
+
+                    <p>
+
+                        Je suis <strong>Abdoulwahab Seyni Soukounde</strong>,
+                        Technicien supérieur dans le domaine de
+                        L’Énergie et de l’Environnement Télécoms.
+
+                    </p>
+
+                    <p>
+
+                        Ma formation à l’
+                        <strong>École Supérieure de la Communication
+                        Électronique et de la Poste (ESCEP)</strong>
+                        M’a permis d’acquérir des connaissances
+                       Dans les domaines de l’énergie.
+Étude de différentes technologies de
+                        Communication et infrastructures télécoms.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-6 col-lg-4 »>
+
+                <div class= »card-custom »>
+
+                    <i class= »bi bi-cpu icon »></i>
+
+                    <h4>
+                        IoT
+                    </h4>
+
+                    <p>
+
+                        Étude de l’Internet des objets et de
+                        Ses applications dans les systèmes
+                        Connectés.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-6 col-lg-4 »>
+
+                <div class= »card-custom »>
+
+                    <i class= »bi bi-code-slash icon »></i>
+
+                    <h4>
+                        Développement Web
+                    </h4>
+
+                    <p>
+
+                        Conception de pages web avec HTML,
+                        CSS, JavaScript et Bootstrap.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-6 col-lg-4 »>
+
+                <div class= »card-custom »>
+
+                    <i class= »bi bi-lightning-charge icon »></i>
+
+                    <h4>
+                        Énergie
+                    </h4>
+
+                    <p>
+
+                        Travaux et études autour des énergies
+                        Renouvelables et des systèmes électriques.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-6 col-lg-4 »>
+
+                <div class= »card-custom »>
+
+                    <i class= »bi bi-display icon »></i>
+
+                    <h4>
+                        Technologies numériques
+                    </h4>
+
+                    <p>
+
+                        Intérêt pour les outils numériques et
+                        Leur utilisation dans les domaines
+                        Techniques.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class= »section bg-light »>
+
+    <div class= »container »>
+
+        <h2 class= »section-title »>
+            Langues
+        </h2>
+
+        <div class= »row g-4 »>
+
+
+            <div class= »col-md-4 »>
+
+                <div class= »card-custom text-center »>
+
+                    <i class= »bi bi-chat-dots icon »></i>
+
+                    <h4>
+                        Français
+                    </h4>
+
+                    <p>
+                        Courant
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-4 »>
+
+                <div class= »card-custom text-center »>
+
+                    <i class= »bi bi-translate icon »></i>
+
+                    <h4>
+                        Anglais
+                    </h4>
+
+                    <p>
+                        Intermédiaire
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class= »col-md-4 »>
+
+                <div class= »card-custom text-center »>
+
+                    <i class= »bi bi-chat-text icon »></i>
+
+                    <h4>
+                        Zarma
+                    </h4>
+
+                    <p>
+                        Courant
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class= »section contact-section » id= »contact »>
+
+    <div class= »container »>
+
+        <h2 class= »section-title »>
+            Contact
+        </h2>
+
+        <div class= »row justify-content-center »>
+
+            <div class= »col-md-8 »>
+
+                <div class= »card-custom text-dark »>
+
+                    <div class= »mb-4 »>
+
+                        <i class= »bi bi-telephone icon »></i>
+
+                        <h5>
+                            Téléphone
+                        </h5>
+
+                        <a
+                            Href= »tel :+22789559098 »
+                            Class= »text-decoration-none »>
+
+                            +227 89 55 90 98
+
+                        </a>
+
+                    </div>
+
+
+                    <div class= »mb-4 »>
+
+                        <i class= »bi bi-envelope icon »></i>
+
+                        <h5>
+                            E-mail
+                        </h5>
+
+                        <a
+                            Href= »mailto :seynisoukoundemail@gmail.com »
+                            Class= »text-decoration-none »>
+
+                            seynisoukoundemail@gmail.com
+
+                        </a>
+
+                    </div>
+
+
+                    <div class= »mb-4 »>
+
+                        <i class= »bi bi-geo-alt icon »></i>
+
+                        <h5>
+                            Localisation
+                        </h5>
+
+                        <p>
+                            Niamey, Niger
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        Href= »mailto :seynisoukoundemail@gmail.com »
+                        Class= »btn btn-primary btn-custom »>
+
+                        <i class= »bi bi-send »></i>
+
+                        Envoyer un e-mail
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p class= »mb-1 »>
+        © 2026 Abdoulwahab Seyni Soukounde
+    </p>
+
+    <small>
+        Énergie • Télécoms • Numérique
+    </small>
+
+</footer>
+
+
+<script src= »https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js »></script>
+
+
+</body>
+</html>
